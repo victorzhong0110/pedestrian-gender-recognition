@@ -1,0 +1,35 @@
+{
+  "pytorch_cpu": {
+    "size_mb": 42.7,
+    "latency": {
+      "mean_ms": 14.08,
+      "std_ms": 2.55,
+      "p50_ms": 13.78,
+      "p95_ms": 15.12,
+      "fps": 71.04
+    },
+    "accuracy": 91.76
+  },
+  "torchscript": {
+    "size_mb": 42.81,
+    "latency": {
+      "mean_ms": 14.87,
+      "std_ms": 2.79,
+      "p50_ms": 14.78,
+      "p95_ms": 17.94,
+      "fps": 67.24
+    },
+    "accuracy": 91.76
+  },
+  "coreml": {
+    "size_mb": 21.34,
+    "latency": {
+      "mean_ms": 0.77,
+      "std_ms": 0.1,
+      "p50_ms": 0.75,
+      "p95_ms": 1.0,
+      "fps": 1298.49
+    },
+    "accuracy": 97.0
+  }
+}

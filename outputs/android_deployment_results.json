@@ -1,0 +1,9 @@
+{
+  "onnx": {
+    "path": "/Users/zhongxudong/Desktop/大数据综合实践/outputs/deploy/GenderClassifier.onnx",
+    "size_mb": 42.72,
+    "accuracy_200": 0.975,
+    "mean_ms": 11.5266,
+    "fps": 86.7556
+  }
+}

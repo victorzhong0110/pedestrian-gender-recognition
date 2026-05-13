@@ -1,0 +1,87 @@
+{
+  "original": {
+    "size_mb": 42.71,
+    "params": 11177538,
+    "metrics": {
+      "accuracy": 0.917632,
+      "mA": 0.915924,
+      "f1": 0.9256,
+      "auc_roc": 0.970898
+    },
+    "latency": {
+      "mean_ms": 13.23,
+      "std_ms": 0.68,
+      "p50_ms": 13.14,
+      "p95_ms": 14.42,
+      "fps": 75.59
+    }
+  },
+  "fp16": {
+    "size_mb": 21.37,
+    "params": 11177538,
+    "metrics": {
+      "accuracy": 0.917368,
+      "mA": 0.915632,
+      "f1": 0.92538,
+      "auc_roc": 0.9709
+    },
+    "latency": {
+      "mean_ms": 12.11,
+      "std_ms": 0.58,
+      "p50_ms": 12.1,
+      "p95_ms": 13.17,
+      "fps": 82.56
+    }
+  },
+  "pruned_30": {
+    "size_mb": 42.71,
+    "params": 11177538,
+    "metrics": {
+      "accuracy": 0.915263,
+      "mA": 0.913559,
+      "f1": 0.923443,
+      "auc_roc": 0.971435
+    },
+    "latency": {
+      "mean_ms": 11.52,
+      "std_ms": 0.5,
+      "p50_ms": 11.44,
+      "p95_ms": 12.45,
+      "fps": 86.79
+    }
+  },
+  "onnx_fp32": {
+    "size_mb": 42.73,
+    "params": 11177538,
+    "metrics": {
+      "accuracy": 0.917632,
+      "mA": 0.915924,
+      "f1": 0.9256,
+      "auc_roc": 0.970898
+    },
+    "latency": {
+      "mean_ms": 12.94,
+      "std_ms": 0.98,
+      "p50_ms": 12.88,
+      "p95_ms": 14.47,
+      "fps": 77.28
+    }
+  },
+  "torchscript": {
+    "size_mb": 42.81,
+    "params": 11177538,
+    "metrics": {
+      "accuracy": 0.917632,
+      "mA": 0.915924,
+      "f1": 0.9256,
+      "auc_roc": 0.970898
+    },
+    "latency": {
+      "mean_ms": 10.77,
+      "std_ms": 0.52,
+      "p50_ms": 10.76,
+      "p95_ms": 11.48,
+      "fps": 92.86
+    }
+  }
+}

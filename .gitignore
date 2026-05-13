@@ -1,0 +1,41 @@
+# Data files (datasets too large for git)
+data/
+
+# Model weights
+outputs/*.pth
+outputs/deploy/*.pth
+outputs/deploy/*.pt
+outputs/deploy/*.onnx
+outputs/deploy/*.onnx.data
+outputs/deploy/*.mlpackage/
+
+# APK
+*.apk
+
+# Android build artifacts
+GenderClassifierApp/app/build/
+GenderClassifierApp/.gradle/
+GenderClassifierApp/build/
+GenderClassifierApp/app/src/main/assets/*.onnx
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Large binary files
+*.zip
+*.tar.gz
+
+# Temp files
+*.tmp
+
+# 旧版报告文件（保留最终版）
+课程报告_基于深度学习的行人性别识别研究.docx
+课程报告_测试原始.docx
+大数据综合实践-实践报告说明-23级.doc
+大数据综合实践-实践报告说明-23级.docx
+extracted_image.jpeg
+local.properties

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">行人性别识别</string>
+    <string name="btn_pick_image">选择图片</string>
+    <string name="btn_take_photo">拍照识别</string>
+    <string name="result_placeholder">请选择或拍摄一张图片进行识别</string>
+</resources>
